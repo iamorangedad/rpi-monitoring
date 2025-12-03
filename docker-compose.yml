@@ -22,6 +22,7 @@ services:
 
   # Portainer - Docker 可视化管理
   portainer:
+    # 报错unreachable→单独部署✅（问题定位：将镜像从portainer/portainer-ce:latest改为portainer/portainer就可以了）
     image: portainer/portainer
     container_name: portainer
     restart: unless-stopped
